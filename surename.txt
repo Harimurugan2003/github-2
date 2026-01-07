@@ -1,0 +1,7 @@
+<<<<<<< Updated upstream
+hello 
+welcome 
+=======
+hello
+world
+>>>>>>> Stashed changes
